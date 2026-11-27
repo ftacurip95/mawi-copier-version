@@ -1,17 +1,15 @@
 {
-  "version": "3.4.0",
-  "installer": "clientes/v3.4.0/MawiHub-Setup-3.4.0.exe",
-  "sha256": "95e690b17ffbdd0cb2cf80423600ade538272e7a9b801fb56749ef3af487e039",
-  "size": 44815401,
+  "version": "3.5.0",
+  "installer": "clientes/v3.5.0/MawiHub-Setup-3.5.0.exe",
+  "sha256": "50de7dcab2f906a1d5e7b21a0609c6421d839c93d353f9e8f543a7a19a2a1b03",
+  "size": 44833109,
   "notes": [
-    "Tus horarios en tu reloj, sin hacer cuentas: cada franja del día ahora puede escribirse en el reloj que tú elijas (España, Londres, Nueva York, tu computador…) y Mawï te la muestra en tus horas. Si copiaste «Londres 09:00–11:00 hora de España», lo escribes tal cual",
-    "Cada franja sigue sola el cambio de hora de SU reloj: la de España cambia con Europa y la de Nueva York con Estados Unidos, así que no se corre una hora en las semanas en que los dos cambian en fechas distintas",
-    "Un atajo en Ajustes › Franjas del día, «Escribir las horas en», pasa todo el perfil de un reloj a otro convirtiendo las horas: la franja sigue siendo la misma, solo cambia cómo la lees. Lo que ya tenías sigue igual (en hora de Nueva York)",
-    "Sesiones dice «hora de España» (u otro reloj) junto a cada franja que no está escrita en hora de Nueva York, y la Bitácora agrupa tus operaciones por esas franjas igual que antes",
-    "Textos más claros: se arreglaron espacios y avisos mal alineados en Actualizaciones, Operar, Ajustes y Gestión, y la tabla «Por franja del día» de la Bitácora se ve entera en el celular"
+    "Sesiones muestra de un vistazo la próxima franja, su hora de inicio y cuánto falta",
+    "Cada franja muestra la hora de referencia junto a la hora del reloj elegido",
+    "El calendario indica cuándo cambia cada reloj y cómo quedarán tus franjas antes y después del cambio"
   ],
-  "published": "2026-11-24",
+  "published": "2026-11-27",
   "updateType": "required",
-  "signature": "x4fsCk8KpZXmf5ycXynFUxNMvL+V1YLoDejENeOIUjhkx3WaC/d+e77GRUzNmoyxKQi9UTQ5ld2A4WyAttuqBA==",
-  "metaSignature": "ZePLs/Q+EwoT3DKqqVeeTTXzjdm5V3grcsT6xO8yLUumLIj8Ho+wVN3viS3FTcwurCQXQV/VvGMejZsnonl1Bw=="
+  "signature": "lgn4P29XziRY3L+jVp03ayw2IKFiUlE/mFIZ5EyOZvng0haixExUOqJCbajXE3U1++4QgEbQe3Xe/jMAXElYAQ==",
+  "metaSignature": "gZQTYiwxEoGC0bJGKZqf1wB0YssbpphlKCIQSiMtV4HdBEVb8g42qLGgnn8xTB5EImRSDCKNibzcf5z8cpKzCw=="
 }
