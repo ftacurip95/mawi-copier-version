@@ -1,17 +1,15 @@
 {
-  "version": "4.1.0",
-  "installer": "clientes/v4.1.0/MawiHub-Setup-4.1.0.exe",
-  "sha256": "2d44bc1907c73f30dec5c1f5c175ff9d0bdbb39caff495c6cf02bc7d543497d5",
-  "size": 44894038,
+  "version": "4.1.1",
+  "installer": "clientes/v4.1.1/MawiHub-Setup-4.1.1.exe",
+  "sha256": "c117f61be9060bbca92440dce8fb19b35c93e127eb57a15c0b7987c70d995785",
+  "size": 44885015,
   "notes": [
-    "Mientras llenas tu plan ves cuánto lo estás cumpliendo y qué regla sigue",
-    "Tu historial: cómo te va cuando sales con el plan en regla (aparece al reunir datos)",
-    "Bitácora: tu plan operación por operación, con un botón para escribir qué pasó",
-    "Bitácora: cuánto cumples cada grupo de tu plan",
-    "Operar abre el panel en tu Plan de trading"
+    "Al eliminar un perfil de sesiones vuelves al que estabas usando",
+    "Antes de borrarlo, Mawï te dice a cuál vas a volver"
   ],
   "published": "2026-12-07",
-  "updateType": "required",
-  "signature": "53gTuMGINrW5eJxT4kSU4PpSBUDG3zXn/KaPGkyw5cjgbbYq3lmC/WhU+DtyFiA2TR2UdxYvoK1ElZSPea2fDg==",
-  "metaSignature": "9dGInQ2kG4LrTJSjpNeLaaBLpu3SBeOj34zTd6rt5dznmQ7IlCek+HnATax8IvCXExjQXm+LO5tRYSkFn6TEAA=="
+  "updateType": "optional",
+  "minVersion": "4.1.0",
+  "signature": "Tnj/4Cwbue1C/593be6atA32VMIXO5ZDcHVgA5WVvU3WTj6qFc8Z5InLJ7v4V3npWbLxmJ4foJ3VyUnn+pgTAg==",
+  "metaSignature": "S0FHhJtx7q2IrUEjm3NeBZhfxt6IOUUWFFFuLxX3FK3Cc1ajav6Q7lZLw6F/AyXFnYRUc4FIUYEpEFfqfpsIBA=="
 }
