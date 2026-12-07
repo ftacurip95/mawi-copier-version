@@ -1,20 +1,17 @@
 {
-  "version": "4.0.0",
-  "installer": "clientes/v4.0.0/MawiHub-Setup-4.0.0.exe",
-  "sha256": "86d42475bd0c37c86af6e17c72b8dc08a4978111a4abc7e98036644eb4dfc203",
-  "size": 44876834,
+  "version": "4.1.0",
+  "installer": "clientes/v4.1.0/MawiHub-Setup-4.1.0.exe",
+  "sha256": "2d44bc1907c73f30dec5c1f5c175ff9d0bdbb39caff495c6cf02bc7d543497d5",
+  "size": 44894038,
   "notes": [
-    "Arma tu plan de trading como un formulario: tus grupos de reglas, tus preguntas y tu estilo",
-    "«¿Sabías que…?»: descubre cómo te va cuando cumples tu plan",
-    "Si quieres, al cerrar la ventana Mawï cierra tus MetaTrader por ti (cuando no hay nada abierto)",
-    "Inicio reúne tu próxima sesión y las cuentas listas para replicar",
-    "Revisa la orden y el riesgo por cuenta antes de enviar",
-    "Sesiones muestra qué reloj cambia y cuándo",
-    "Encuentra cuentas y pares que necesitan atención",
-    "Gestiona posiciones existentes cuando haya una actualización requerida"
+    "Mientras llenas tu plan ves cuánto lo estás cumpliendo y qué regla sigue",
+    "Tu historial: cómo te va cuando sales con el plan en regla (aparece al reunir datos)",
+    "Bitácora: tu plan operación por operación, con un botón para escribir qué pasó",
+    "Bitácora: cuánto cumples cada grupo de tu plan",
+    "Operar abre el panel en tu Plan de trading"
   ],
-  "published": "2026-12-04",
+  "published": "2026-12-07",
   "updateType": "required",
-  "signature": "xoEFkk+MFYiogfaaGH1k8wCVfb7VYrnjbm5KYj9BxL+zecMmV7917QlMSb6/FzBYeSKRNfLdnAy2lH6kw38fAQ==",
-  "metaSignature": "t9+rF+cV2ziDw6F+H0+Zvi7CiJlYV26ko/HIQUYAYUW/YtC/eQanDqMek57ztvHGoDYTmktAfYKwfOxcKcgdDw=="
+  "signature": "53gTuMGINrW5eJxT4kSU4PpSBUDG3zXn/KaPGkyw5cjgbbYq3lmC/WhU+DtyFiA2TR2UdxYvoK1ElZSPea2fDg==",
+  "metaSignature": "9dGInQ2kG4LrTJSjpNeLaaBLpu3SBeOj34zTd6rt5dznmQ7IlCek+HnATax8IvCXExjQXm+LO5tRYSkFn6TEAA=="
 }
