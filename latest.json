@@ -1,15 +1,15 @@
 {
-  "version": "4.1.1",
-  "installer": "clientes/v4.1.1/MawiHub-Setup-4.1.1.exe",
-  "sha256": "c117f61be9060bbca92440dce8fb19b35c93e127eb57a15c0b7987c70d995785",
-  "size": 44885015,
+  "version": "4.2.0",
+  "installer": "clientes/v4.2.0/MawiHub-Setup-4.2.0.exe",
+  "sha256": "b7e63b454171e1adf95c36423508d280a09edf632dee61b8cab0b872c9b0a057",
+  "size": 44874115,
   "notes": [
-    "Al eliminar un perfil de sesiones vuelves al que estabas usando",
-    "Antes de borrarlo, Mawï te dice a cuál vas a volver"
+    "Edita el plan de operaciones cerradas cuando lo permitas en Configuración",
+    "Evalúa tus Order Blocks en el Plan de trading y reflexiona sobre tus pérdidas",
+    "Consulta gráficas más claras y resultados en R corregidos por franja"
   ],
-  "published": "2026-12-07",
+  "published": "2026-12-09",
   "updateType": "optional",
-  "minVersion": "4.1.0",
-  "signature": "Tnj/4Cwbue1C/593be6atA32VMIXO5ZDcHVgA5WVvU3WTj6qFc8Z5InLJ7v4V3npWbLxmJ4foJ3VyUnn+pgTAg==",
-  "metaSignature": "S0FHhJtx7q2IrUEjm3NeBZhfxt6IOUUWFFFuLxX3FK3Cc1ajav6Q7lZLw6F/AyXFnYRUc4FIUYEpEFfqfpsIBA=="
+  "signature": "qWVavfu//hUW5ogzrab2QSPHMqWIdW8C7nSGUZag4Hq7n+5e1HwWWJWYHax4I+/XFWeAdzSqmftg7F8ziQ2cBA==",
+  "metaSignature": "Q/NtShjZ6mQmPb2y2tfZGMKubxQUHdq7nJz0pPKpBujIG6O7JtT/Lwor79B8j9dCOjiV/6bgxTjSP05IlBCxAw=="
 }
