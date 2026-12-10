@@ -1,15 +1,16 @@
 {
-  "version": "4.2.0",
-  "installer": "clientes/v4.2.0/MawiHub-Setup-4.2.0.exe",
-  "sha256": "b7e63b454171e1adf95c36423508d280a09edf632dee61b8cab0b872c9b0a057",
-  "size": 44874115,
+  "version": "4.2.1",
+  "installer": "clientes/v4.2.1/MawiHub-Setup-4.2.1.exe",
+  "sha256": "4d91668fdb4c2c9798d3dff85710f92224e849cdd1d5df6755ee84284f7095b4",
+  "size": 44880459,
   "notes": [
-    "Edita el plan de operaciones cerradas cuando lo permitas en Configuración",
-    "Evalúa tus Order Blocks en el Plan de trading y reflexiona sobre tus pérdidas",
-    "Consulta gráficas más claras y resultados en R corregidos por franja"
+    "Completa el plan de trading desde cada operación activa",
+    "Protegemos el plan si no se pudo guardar y puedes reintentarlo",
+    "El Diario carga más operaciones sin separar sus réplicas",
+    "La app comprueba la actividad antes de solicitar el cierre automático de MetaTrader"
   ],
-  "published": "2026-12-09",
-  "updateType": "optional",
-  "signature": "qWVavfu//hUW5ogzrab2QSPHMqWIdW8C7nSGUZag4Hq7n+5e1HwWWJWYHax4I+/XFWeAdzSqmftg7F8ziQ2cBA==",
-  "metaSignature": "Q/NtShjZ6mQmPb2y2tfZGMKubxQUHdq7nJz0pPKpBujIG6O7JtT/Lwor79B8j9dCOjiV/6bgxTjSP05IlBCxAw=="
+  "published": "2026-12-10",
+  "updateType": "required",
+  "signature": "pJQTTC81HSyCu0280n4674RFTTqb74zU2oGdNpFaStSU/Bs1FHAUaGPkTfwrGFdPMdTfyJjuA+okTDP5I8GXCA==",
+  "metaSignature": "r26QQdzU3ZTxxq3sBhGXFmVhjlj1pUgAAHTXRRN8d0Zb+yjX/kYXu1sNreSkvpaevO7Nj8S28jFsnyy2Or8HCQ=="
 }
